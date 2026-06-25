@@ -1,4 +1,4 @@
-public class Cuenta {
+public abstract class Cuenta {
     protected double saldo;
     //constructor
     public Cuenta(double saldoInicial) {
@@ -20,14 +20,8 @@ public class Cuenta {
             System.out.println("El monto a depositar debe ser mayor a 0.");
         }
     }
-    public void retirar(double monto){
-        if(monto>0 && (this.saldo-monto)>=0){
-            this.saldo -= monto;
-            System.out.println("Retiro existoso. Su saldo actual es de: " + saldo);
-        }else{
-            System.out.println("Fondos insuficientes para retirar");
-        }
-    }
+    public abstract void retirar(double monto);
+
     @Override
     public String toString() {
         return "Cuenta Bancaria Saldo Disponible: $" + this.saldo;

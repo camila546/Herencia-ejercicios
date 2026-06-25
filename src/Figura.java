@@ -1,9 +1,5 @@
-public class Figura {
+public abstract class Figura {
 
-    public double calcularArea(){
-        return 0;
-    }
-    public double calcularPerimetro(){
-        return 0;
-    }
+    public abstract double calcularArea();
+    public abstract double calcularPerimetro();
 }

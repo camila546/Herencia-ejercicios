@@ -1,4 +1,4 @@
-public class Animal {
+public abstract class Animal {
     protected String nombre;
     protected int edad;
 
@@ -21,10 +21,7 @@ public class Animal {
     public void setEdad(int edad) {
         this.edad = edad;
     }
-    public void hacerSonido(){
-        System.out.println("El animal hace un sonido");
-
-    }
+    public abstract void hacerSonido();
     @Override
     public String toString() {
         return "Animal Nombre: " + this.nombre + "| Edad: " + this.edad;

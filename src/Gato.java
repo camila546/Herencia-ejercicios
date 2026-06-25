@@ -16,7 +16,6 @@ public class Gato extends Animal {
 
     @Override
     public void hacerSonido() {
-        super.hacerSonido();
         System.out.println("el gato hace: Miauuuuu");
     }
     @Override

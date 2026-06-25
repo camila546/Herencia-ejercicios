@@ -3,9 +3,6 @@
 public class Main {
     public static void main(String[] args) {
         //ejercicio 1
-        Animal a = new Animal("cuqui", 5);
-        a.hacerSonido();
-
         Gato g = new Gato("Gatis", 2, "Siames");
         g.hacerSonido();
 
